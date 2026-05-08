@@ -1,0 +1,19 @@
+[debug] [2026-03-29T20:08:40.721Z] ----------------------------------------------------------------------
+[debug] [2026-03-29T20:08:40.722Z] Command:       /opt/homebrew/Cellar/node/24.2.0/bin/node /opt/homebrew/bin/firebase init
+[debug] [2026-03-29T20:08:40.722Z] CLI Version:   15.12.0
+[debug] [2026-03-29T20:08:40.722Z] Platform:      darwin
+[debug] [2026-03-29T20:08:40.722Z] Node Version:  v24.2.0
+[debug] [2026-03-29T20:08:40.722Z] Time:          Sun Mar 29 2026 22:08:40 GMT+0200 (Central European Summer Time)
+[debug] [2026-03-29T20:08:40.722Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/gokulr/Developer/PersonalWorkspace/My_Portfolio_Germany
+

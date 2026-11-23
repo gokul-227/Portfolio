@@ -1,0 +1,82 @@
+[
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-m-1.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-f-1.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-m-2.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-f-2.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-m-3.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-f-3.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-m-4.webp"
+  },
+  {
+    "source": "about-creative.html",
+    "target": "assets/img/person/person-f-4.webp"
+  },
+  {
+    "source": "portfolio-cloud.html",
+    "target": "assets/img/portfolio/CIAM.pngCIAM.png"
+  },
+  {
+    "source": "portfolio-cloud.html",
+    "target": "assets/img/portfolio/LRL-Data-Ingestion.jpegp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-m-1.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-f-1.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-m-2.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-f-2.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-m-3.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-f-3.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-m-4.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-f-4.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-m-5.webp"
+  },
+  {
+    "source": "about-cloud.html",
+    "target": "assets/img/person/person-m-6.webp"
+  }
+]

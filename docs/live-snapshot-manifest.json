@@ -1,0 +1,1286 @@
+{
+  "capturedAt": "2026-11-23T12:35:15.752237+00:00",
+  "origin": "https://gokul-portfolio-227.web.app",
+  "sourceHint": "/Users/gokulr/Gokul/Gokul_Portfolio",
+  "files": [
+    {
+      "path": "portfolio-details-database-archival-solution.html",
+      "status": 200,
+      "sha256": "f06c4e56f6cdbf25fa8633a067ddd1c5b15833f2d7381a519bca343396e9cc59",
+      "bytes": 13147,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details-aws-data-engineering-warehousing.html",
+      "status": 200,
+      "sha256": "e9f0abf8fd06de7657256d6f289e726f3111c9edaba965e2bae7c957778fd4c2",
+      "bytes": 7133,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-csv-to-api-migration.html",
+      "status": 200,
+      "sha256": "c59dc62ec088f3f68a3dfb64a538ca3f0d56734fcf7302338cf66de322051b3b",
+      "bytes": 13055,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-aws-engineering-knowledge-chatbot.html",
+      "status": 200,
+      "sha256": "ec059afb9bb39c49a825df81ad133db6a7eb73422568bac51bf422a95f8b753a",
+      "bytes": 13009,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "about-creative.html",
+      "status": 200,
+      "sha256": "7c39c7891709e3817c488c46dd0fb1cceb581cc18606fcefa6cf1ed1661dc92f",
+      "bytes": 33105,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-api-system-integration.html",
+      "status": 200,
+      "sha256": "4ce4bc0173f59c01e1147a03ea67a2e3deca1ccf28b786f66a2db4c64100dd5c",
+      "bytes": 11951,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-aws-multidb-archival-governance-lakehouse.html",
+      "status": 200,
+      "sha256": "73b71db49bf06ffc3780472296b0d455cfa7d4ae75a79ead39fe5c8bd82f0af2",
+      "bytes": 13595,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "340152c8291636436967864889fd1066954445b88e1e7450e1cec025f4c23457",
+      "bytes": 7472,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": false
+    },
+    {
+      "path": "portfolio-details-history-data-migration.html",
+      "status": 200,
+      "sha256": "0aaa4eb927827ebcd2f3bb9102a5b1882089c9e0c06a2649b43d26ca6f3d1780",
+      "bytes": 13274,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "services-creative.html",
+      "status": 200,
+      "sha256": "b94273617085dc9a7ad21a6ee54bf9c954780a6d48c22cac3efa3eb8e9f01175",
+      "bytes": 11666,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-creative.html",
+      "status": 200,
+      "sha256": "62c3b112136d7744e1f39ba87e172f9551f2c1909c2c2b445494a375fdbb12b2",
+      "bytes": 18760,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-cloud.html",
+      "status": 200,
+      "sha256": "026d71927009253cdb9b106247189f6bb7ba3187080ab422d94c46821683fe8f",
+      "bytes": 20507,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-healthcare-application-modernization-on-aws.html",
+      "status": 200,
+      "sha256": "b343cbeca16ae6077dab1084a8ecf7617228501b326d3aba553a7d5471162d0a",
+      "bytes": 13485,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "resume-creative.html",
+      "status": 200,
+      "sha256": "1c29783acd94fccb18a218b1439a1fb24782383279e0782eb503d384ffe8daab",
+      "bytes": 11399,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "contact.html",
+      "status": 200,
+      "sha256": "5f2698237290aa1806b9b7fc92eca93b0d20e8bfa841902f8bd671783de05ab5",
+      "bytes": 12085,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": false
+    },
+    {
+      "path": "portfolio-details-data-extract-report-migration.html",
+      "status": 200,
+      "sha256": "9924d03bc0f66abe26008d93ba6151bee607118b6e5f5966cb01d7f9dd611edc",
+      "bytes": 11886,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details-aws-cloud-data-security-and-governance.html",
+      "status": 200,
+      "sha256": "ed893af1c624a41a90aab04ce71c209d57c888b5992c3b68611c322722d549a3",
+      "bytes": 7215,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details.html",
+      "status": 200,
+      "sha256": "158aa7aa1c5751060a3fbd025608b4a83fa793cd65f8ec377beaa82e7febff03",
+      "bytes": 9497,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "sha256": "b77b97fe780d35d18248abd1d2f42f444afbabe43f6abcd8fa8ebb3d47825eee",
+      "bytes": 1808,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details.html",
+      "status": 200,
+      "sha256": "a0b68529fd78198ec3ffc408884a55802f497fa8ed261fe74b48ab189ced6b1d",
+      "bytes": 11164,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-healthscore-card.html",
+      "status": 200,
+      "sha256": "682e8547a22d094339fea6b4bcbc252cc2bc5a07b262cd74fcceed6d85aadf25",
+      "bytes": 12956,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "services-cloud.html",
+      "status": 200,
+      "sha256": "1f31f42ed09d050cf1fbde9ed1eedac3754903e8210bd203caac064ac30d2a08",
+      "bytes": 10710,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-ciam-data-Ingestion.html",
+      "status": 200,
+      "sha256": "59f177074443db5ccbe35e5d6c9cb4d062f900bd68eea83344530650baf1fa06",
+      "bytes": 13219,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details-aws-cloud-infrastructure-automation.html",
+      "status": 200,
+      "sha256": "8c29e81faa60848f3487a0c7fc7b3555798efd23338cd617c6c4310be38f9661",
+      "bytes": 7372,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details-aws-real-time-data-processing.html",
+      "status": 200,
+      "sha256": "d81b6133606246fbc41042e3b98eac9ed9416791f2fba1b67e2bdf4836785156",
+      "bytes": 7092,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-aws-lakehouse-conversational-analytics.html",
+      "status": 200,
+      "sha256": "369b738d772d77deb85cb450b998c7f3bfa115a97c5100de24af647b48f56c83",
+      "bytes": 12971,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "starter-page.html",
+      "status": 200,
+      "sha256": "3001ca19dc9b3d3d043377b735c77a35b3bd633e2f1d3c2fc27812a97df90981",
+      "bytes": 8573,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-inhouse-cloud-archival-solution.html",
+      "status": 200,
+      "sha256": "c6de0fd6141bf95c096451902796442acba8caf7bb3a7f1e59585b826d8d8222",
+      "bytes": 12609,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "resume-cloud.html",
+      "status": 200,
+      "sha256": "c21144363be899174989fb755b8242f32822a2f8179c4d0e7af1318a277d3be6",
+      "bytes": 22182,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-LRL-data-ingestion.html",
+      "status": 200,
+      "sha256": "ece5adb7d41ef5deef651d278e93ed818bb6f4963a961e376792a776612891d8",
+      "bytes": 13562,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-aws-data-anamoly-intelligence-platform.html",
+      "status": 200,
+      "sha256": "4dadb018d9d8991488db3f41e9eb155f1c1137d538e4943936325e570a923a06",
+      "bytes": 12996,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-aws-flat-file-archival-lakehouse.html",
+      "status": 200,
+      "sha256": "2858a1f6712c35f527a60ec6c833aaa78942acdede0ba260ebfc974632d7089e",
+      "bytes": 13214,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details-aws-cloud-architecture-design.html",
+      "status": 200,
+      "sha256": "fc6f9a35b57c609017010e4dfcabbc3093fc840869c7cab9e609fb777ed6d167",
+      "bytes": 7365,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "portfolio-details-aws-rdbms-archival-governance-lakehouse.html",
+      "status": 200,
+      "sha256": "4812d68d05d3411f93de0cd661b67477a7d66a35a41bf97a2fca0f2593ee5aea",
+      "bytes": 13213,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "about-cloud.html",
+      "status": 200,
+      "sha256": "b6e96da940e8f56b5f1c92c8c3f1604e7b9cfece06635ac99d681a39869eb6be",
+      "bytes": 40697,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "service-details-aws-cloud-cost-optimization.html",
+      "status": 200,
+      "sha256": "888b0468c13b9b457463ec98054f7c6b4320b2d367f4f31ba5a1649001c9f38e",
+      "bytes": 7242,
+      "contentType": "text/html; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "status": 200,
+      "sha256": "c23a50c3a658b24c82f5d8c3e4dede0ca9cc34263eb0a700bf261dda39f37dc9",
+      "bytes": 32579,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/js/main.js",
+      "status": 200,
+      "sha256": "23bcd2b2379382ec424d007afbb7273cb9f1ef114ea0cfd6878dba2f417256ef",
+      "bytes": 5561,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/profile-img1.jpg",
+      "status": 200,
+      "sha256": "933bc9c87269a35a604c45ee68f09d905b7c5bd65da2d916e2e19df134508fb5",
+      "bytes": 1200193,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/hero-bg.jpg",
+      "status": 200,
+      "sha256": "b429413a8f0f57e051b6277ccebd30acddf80254f48489acb14943a4708191fb",
+      "bytes": 102987,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/hero-bg1.jpg",
+      "status": 200,
+      "sha256": "065bbb3254889690269bca76707bc445d1d543963acc61ff6c68536d5fb4167f",
+      "bytes": 86295,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/apple-touch-icon.png",
+      "status": 200,
+      "sha256": "b2156d87c51068306f9258d9501c6769148f070b5581113a8dff14cfffa2eeb4",
+      "bytes": 7489,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/profile-img.jpg",
+      "status": 200,
+      "sha256": "3b4009dac9dcf471277b5a4dd3b10e627bd4bc97a674a4a19a37c902a993d791",
+      "bytes": 131317,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/logo.webp",
+      "status": 200,
+      "sha256": "45a0d39a18a15415d9116090fad629d8146651ac6b07633c47018abb9ccb72ee",
+      "bytes": 2336,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/favicon.png",
+      "status": 200,
+      "sha256": "de9aec12f7077e8cc2b9222ffcc3d466f4795e50bbe8ea50eb130d3756afa1b7",
+      "bytes": 1156,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/profile-img_copy.jpg",
+      "status": 200,
+      "sha256": "0c573386d4d51c99a2fe42f08d3bcffe2afbf053e52a9ada68cf071f8d99d1bf",
+      "bytes": 11405,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/swiper/swiper-bundle.min.css",
+      "status": 200,
+      "sha256": "74ca6aae5468dbc924790c3b4d219a089b90a34bad53a0f7ca3a73e73b6f5ab8",
+      "bytes": 18454,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/swiper/swiper-bundle.min.js",
+      "status": 200,
+      "sha256": "985f1224c0eeec99d367a9db35e58e44b21e7eb9ce45831b15b4c108e41fd97f",
+      "bytes": 154597,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/isotope-layout/isotope.pkgd.min.js",
+      "status": 200,
+      "sha256": "081ae9baaacc857c1c2cb51de6dbd0e1eb811c2761ef01a50df373f2f6eefe22",
+      "bytes": 35445,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/isotope-layout/isotope.pkgd.js",
+      "status": 200,
+      "sha256": "699713f69dbd2387b7c3b57204bcdc3d86d3ac350718a7ad65a5293e0d2c53eb",
+      "bytes": 91398,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/waypoints/noframework.waypoints.js",
+      "status": 200,
+      "sha256": "c8f4833e03df3d72f1fc0717b502538300c6f51d316d180d023ff47e2ceee39e",
+      "bytes": 21112,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/typed.js/typed.module.js",
+      "status": 200,
+      "sha256": "d9ae67d6b41d8f9d6564e7a5d66ed52480f5be58886a9e4dada8f4c19af9e87a",
+      "bytes": 9687,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/typed.js/typed.umd.js",
+      "status": 200,
+      "sha256": "58424467abb3fa4b302a80c7108fe20ca8328e4ecb4275cf1a04db3fa5f83f27",
+      "bytes": 9843,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap-icons/bootstrap-icons.css",
+      "status": 200,
+      "sha256": "004322721c8557331759bc6ddaacbb689b0f0715d688aec82bd056d2d5b5cc3b",
+      "bytes": 99556,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap-icons/bootstrap-icons.min.css",
+      "status": 200,
+      "sha256": "a5d6387a32ca3baec4d02336b5b3edab50c9dd518355576a011ea3dd9c1d884e",
+      "bytes": 87008,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/php-email-form/validate.js",
+      "status": 200,
+      "sha256": "920f97d425297771c69e25d7fc07cc62b430aae8be0681d8355f57a9362ab6b8",
+      "bytes": 2735,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/imagesloaded/imagesloaded.pkgd.min.js",
+      "status": 200,
+      "sha256": "86dacb15f649eafe6e74e1bede434b20d20a87682fa0aab01211d87d34cc2027",
+      "bytes": 5485,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/purecounter/purecounter_vanilla.js",
+      "status": 200,
+      "sha256": "fee31474403c6f8d140b83d8db9d3eb855c48aea51a41bf273d1f61367c730fb",
+      "bytes": 5417,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/aos/aos.esm.js",
+      "status": 200,
+      "sha256": "0f2b605ee9c75a798527d529f6f0dbcc11ded8fcc9cae7219a8ce8fd9814d092",
+      "bytes": 19768,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/aos/aos.css",
+      "status": 200,
+      "sha256": "8695f5fc64d65593f9763a5b28d14bc34e3cf802317e1ffad2125a7c8fedfafe",
+      "bytes": 28765,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/aos/aos.cjs.js",
+      "status": 200,
+      "sha256": "4f2f49f5c526bfd9457fa74830e01104f829c5e524ada5060690b054d6da6ef3",
+      "bytes": 19941,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/aos/aos.js",
+      "status": 200,
+      "sha256": "dd1f9acf13b12f189da475e0f23c7c505767859ab620aac636964974093c281d",
+      "bytes": 13800,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2",
+      "status": 200,
+      "sha256": "6c75710364a1ca5604267716f6d28997b26319fdb078cf11e0b42ab66ff2ea61",
+      "bytes": 134044,
+      "contentType": "font/woff2",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff",
+      "status": 200,
+      "sha256": "f55513b7b591cb84a3b87ff0e34ea24d4831d6fedc22e54b911ca64b5b544a15",
+      "bytes": 180288,
+      "contentType": "font/woff",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/glightbox/css/glightbox.css",
+      "status": 200,
+      "sha256": "f610e11d92a58d4b7962bc085bf2fb360f5008ed15edd13318ef5dbe00770267",
+      "bytes": 17372,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/glightbox/css/glightbox.min.css",
+      "status": 200,
+      "sha256": "6d3f62d4d17969f9c70e9438cf671004725019e868123f2ebc295a006f8d5d2d",
+      "bytes": 13749,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/glightbox/js/glightbox.js",
+      "status": 200,
+      "sha256": "91d8c7ce3391bb981573e09a31ec85550ee40b0b99de55f540f76a9ef96c93d4",
+      "bytes": 109549,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/glightbox/js/glightbox.min.js",
+      "status": 200,
+      "sha256": "c67c59cdf980793b0216c9de9c6ebf688418838822af1e50b09439e3aa289ff3",
+      "bytes": 56343,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap.min.css",
+      "status": 200,
+      "sha256": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede",
+      "bytes": 232111,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-grid.rtl.min.css",
+      "status": 200,
+      "sha256": "0cf051030566300dbe5c37316e51741de3f1070c99d69b6ab451454c88740fd1",
+      "bytes": 51864,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-utilities.rtl.css",
+      "status": 200,
+      "sha256": "2ea67a2d49c828015ef5f5f0988e2f9815625a13db312b459ea4c07602c8e2da",
+      "bytes": 107806,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-reboot.rtl.css",
+      "status": 200,
+      "sha256": "7fc078a56fb233e9a0cdf681cbd0efab514c121ef958818afc293b6f5e920492",
+      "bytes": 12149,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-utilities.css",
+      "status": 200,
+      "sha256": "390f9de7afef4c3a68368f96899fa0ef6a08c3afb1599c7ea288d97ac89a23ff",
+      "bytes": 107938,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap.css",
+      "status": 200,
+      "sha256": "4a50207b956a4ab943640ee993118b554a34e96a23261cfe58b9aa1807a7849b",
+      "bytes": 280311,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-grid.min.css",
+      "status": 200,
+      "sha256": "8d09c629f0198c538a1f46908e742b247d2b1398e95669c4a820ab3d65c92ffc",
+      "bytes": 51789,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap.rtl.min.css",
+      "status": 200,
+      "sha256": "b9048c83571ab73da54395b6b307219f9eb9c5447f4f8edb17a069eb0f19465a",
+      "bytes": 232219,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-reboot.min.css",
+      "status": 200,
+      "sha256": "0b56cde507cfa4d5d219f71df2e2d0a9b14bd6f589583818b874fb026f0f47f7",
+      "bytes": 10205,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap.rtl.css",
+      "status": 200,
+      "sha256": "39911412c957c60512a4b23a0ea1903ed5f3a0f9f7bb7446c55a99bb2e5f7463",
+      "bytes": 279526,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-reboot.css",
+      "status": 200,
+      "sha256": "aab39007c15ae7165880653e69a970e48d561049f8633ac31bba21aea46c412e",
+      "bytes": 12156,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-utilities.min.css",
+      "status": 200,
+      "sha256": "ed4cbc75169db612c3c73279698890dcdadc514094798686cae1cadda536bced",
+      "bytes": 85457,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-grid.css",
+      "status": 200,
+      "sha256": "debef2607bc18da92921bd9559ec954a397ba5439d295e4face3e76f98dab9f3",
+      "bytes": 70323,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-utilities.rtl.min.css",
+      "status": 200,
+      "sha256": "1bc8db7e861d1eb6a6ed461dd1a4e081f30a5714b980129d1d54589f21bc822a",
+      "bytes": 85386,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-reboot.rtl.min.css",
+      "status": 200,
+      "sha256": "34dd5626c71e17acb8a2b1912d99b83d4d2a1b8e8bffab35942c7af43d4a06b4",
+      "bytes": 10277,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/css/bootstrap-grid.rtl.css",
+      "status": 200,
+      "sha256": "76a8a1d40131b5b25964ea91c691cb86f272c528e99b497201c7ce0bf8412d99",
+      "bytes": 70397,
+      "contentType": "text/css; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/js/bootstrap.esm.min.js",
+      "status": 200,
+      "sha256": "f9280841ae00ff8c36baa9e829833dd9fc893c70d67b63c552f601a88fdfbc81",
+      "bytes": 73811,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/js/bootstrap.esm.js",
+      "status": 200,
+      "sha256": "3c36e18ebe2539579edf7e440f3e02bcc46c2ad9efbc55b219b732af355d0aab",
+      "bytes": 135902,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/js/bootstrap.bundle.js",
+      "status": 200,
+      "sha256": "69566344cf5722be51acbc90fdb26c24eb01cc1c153f738b16b2fa87ccd3b510",
+      "bytes": 207836,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/js/bootstrap.js",
+      "status": 200,
+      "sha256": "1b6e856e8a636bcdde4588e63a1061ced96edbb468127b25243629634d402079",
+      "bytes": 145474,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js",
+      "status": 200,
+      "sha256": "e4fd49181388c48ec5040bd3fe66f57c29c8e67fcd8502b3354b96ec7ab47cc7",
+      "bytes": 80496,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/vendor/bootstrap/js/bootstrap.min.js",
+      "status": 200,
+      "sha256": "7b0f14895d69247fd88e93840489cfd47c55bd3fd27eb0a6c12a14cc5f492207",
+      "bytes": 60539,
+      "contentType": "text/javascript; charset=utf-8",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/person/person-m-13.webp",
+      "status": 200,
+      "sha256": "437df35018ddc7a1c6546254f1a6a6ae966e098540c12c7bd74f48a0fab491e9",
+      "bytes": 37606,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/person/person-f-5.webp",
+      "status": 200,
+      "sha256": "073f85a87d653f9166355c522edbbd684e632f0a9d178bd4993062d811661d0e",
+      "bytes": 57470,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/person/person-m-12.webp",
+      "status": 200,
+      "sha256": "7d5a485a383ad46bb0d26200abd3396ecfbc349bbf85e20963a7c6691d8db6a6",
+      "bytes": 29842,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/person/person-f-12.webp",
+      "status": 200,
+      "sha256": "653d9c14b6fcbc98d51390f08975d897224f69b8f06d9d116074b3845fffc971",
+      "bytes": 32746,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/person/person-m-9.webp",
+      "status": 200,
+      "sha256": "999d89a9f51433c7b907add172e5a44528748c649771275d2b55089727b9557e",
+      "bytes": 32732,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/CIAM_ETL_GLUE.png",
+      "status": 200,
+      "sha256": "1a2b445de59dcb26bfb68f6f5dc62b1f3fac42fff41414cc944bb4054965f318",
+      "bytes": 235902,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-6.webp",
+      "status": 200,
+      "sha256": "bc68d4f83ebeeccb11089e72f32c71d07f879e9f48ceb556fcd7508e3bd92120",
+      "bytes": 16826,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/CIAM-architecture.png",
+      "status": 200,
+      "sha256": "1a2b445de59dcb26bfb68f6f5dc62b1f3fac42fff41414cc944bb4054965f318",
+      "bytes": 235902,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-rdbms-archival-governance-Lakehouse.png",
+      "status": 200,
+      "sha256": "3d30773a8606d5bab3f735fc1c81ade29ae6fdf5d1b40de2b7894ae2ad43fc60",
+      "bytes": 23727,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-Data-Anamoly-Intelligence-Platform.png",
+      "status": 200,
+      "sha256": "46495b8447cf1c24afc41eda6d4077c2a1c55356b2bc0839c78db7671d11c62f",
+      "bytes": 2517862,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/images.jpeg",
+      "status": 200,
+      "sha256": "02b880e0787411cee05af45fb2ca7d7ce4f76d4be0f49b29391343fe30a21a03",
+      "bytes": 38754,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-7.webp",
+      "status": 200,
+      "sha256": "1c77a78977a4489f1699f704dfbaa9c575e3b5a7443a316037a0ac8f4f493c2f",
+      "bytes": 36312,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-AI-Lakehouse-Coversational-Analytics-architecture.png",
+      "status": 200,
+      "sha256": "0530e2e3a89a429aa04ee6a2f50eb4e602715d72ba5c051e199de1e02066a405",
+      "bytes": 4709171,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/database-archival-solution-architecture.jpeg",
+      "status": 200,
+      "sha256": "a48169884004ef3ed8498a8e6c5f3c2e15efc25e15796bb55e563a3a3a6548de",
+      "bytes": 308432,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/HEALTHSCORE_ETL.png",
+      "status": 200,
+      "sha256": "6e19c79e0f0cc220c3eb2a31f33179595a790a8e898de89680f748bee1825da9",
+      "bytes": 228690,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-AI-Engineering-Knowledge-Chatbot-Architecture .png",
+      "status": 200,
+      "sha256": "a5c7044b913b99f17011034f58be04f915798ea773b4dab122142fbfb4a94549",
+      "bytes": 58297,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-history-data-migration.jpg",
+      "status": 200,
+      "sha256": "ca6e2f358cd0b5886e451f3aecc3d9fb75ab32e9bde6f88d3668c811b6c3965e",
+      "bytes": 108412,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-Data-Anamoly-Intelligence-Platform-architecture.png",
+      "status": 200,
+      "sha256": "40116d43b2bd3e7cfca7d678c93616cc48067302c4df463d4f8736c0def045e6",
+      "bytes": 244832,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/HCM-Taleo-Extract-Architecture.jpeg",
+      "status": 200,
+      "sha256": "ce6cc5675072ba29b2336b59081f2b0a9f51dfade89929adb91f99f9ceb9a0e6",
+      "bytes": 75876,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/images (1).jpeg",
+      "status": 200,
+      "sha256": "9c0daa9f68245ee9e8f74d23f7be5847ad586b80e58bbbd17a6738aca9fb9b9d",
+      "bytes": 38772,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/InHouseCloudArchival.png",
+      "status": 200,
+      "sha256": "e82a9c2881e0064d3bd09f3679cd27864bd4202730d0ca217583569aea4da045",
+      "bytes": 1108657,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-10.webp",
+      "status": 200,
+      "sha256": "02e9ff9cbd8172e1a2fcb068ffa03a1b2300a8ae5984518c14d853eb0e650d18",
+      "bytes": 20598,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/cloud-archive.gif.webp",
+      "status": 200,
+      "sha256": "05cbe46c2d9c974a80047078256fa571b7f3fab3ae5aa3ec3a51f36cd2348a17",
+      "bytes": 33684,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/InhouseCloudArchival-architecture.png",
+      "status": 200,
+      "sha256": "69409009aa1fca98b196e10aeea2c23fb7f8b074241b5d1eff817030290e67aa",
+      "bytes": 249818,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-MultiDB-Archival-Governance-Lakehouse-architecture.png",
+      "status": 200,
+      "sha256": "711f46bf39e46395eedbab6a90e3746ae3c7730d339a71b8aeed2d050278f6b9",
+      "bytes": 418297,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/GT-Connect.png",
+      "status": 200,
+      "sha256": "50120a13b9ed3727bfbac29585d4541af43bbf652b01e662e2e2ffc18073b95a",
+      "bytes": 212756,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/CIAM.png",
+      "status": 200,
+      "sha256": "18e26caa8b30d4a44729f19937ad61c9b1c0ecab050e9f32f8644eb3f6d330bf",
+      "bytes": 35419,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-1.webp",
+      "status": 200,
+      "sha256": "81afd28d0a123fb5d07056afce0fab3192a01259dc7cd3ff9e997b99664b031d",
+      "bytes": 25988,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/database-archival-solution.png",
+      "status": 200,
+      "sha256": "69b266d05de9d4c52298565e9630acfbedac5fbbbb4af6a08bd80ad8896f3875",
+      "bytes": 29091,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-Flat-Files-Archival-Lakehouse.png",
+      "status": 200,
+      "sha256": "1e7d3cb35b101a76cd4ac252a6ddaf55369186217c83de8b09d959885022f55e",
+      "bytes": 177975,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-MultiDB-Archival-Governance-Lakehouse.jpeg",
+      "status": 200,
+      "sha256": "c9f32161c1c5eebc43fba2fa9f5f3ecb675f1e96d513f722e343ad0653d092c6",
+      "bytes": 31953,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/Eightfold_HCM-Taleo-System-Integration-Architecture.jpg",
+      "status": 200,
+      "sha256": "6409709da09e04790b1d27c1cbeefa563342d502e036ef50e2d72437ec037c18",
+      "bytes": 98237,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-11.webp",
+      "status": 200,
+      "sha256": "ad9fbe8ed8558af10f5f389b97d9ddcec8b1e8b305ce032bb202d735b17acc81",
+      "bytes": 94050,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-rdbms-archival-governance-Lakehouse-architecture.png",
+      "status": 200,
+      "sha256": "73f073edd29c8a4fecc54f532d8328fe2be202807bb320ab58be352782feebe1",
+      "bytes": 147068,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-12.webp",
+      "status": 200,
+      "sha256": "fbd33b16cc9f754aae21bb22ca8e611725f36a252f21f0dff0a8f4cedbe90469",
+      "bytes": 38250,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/LRL-Ingestion-Architecture.png",
+      "status": 200,
+      "sha256": "4bd1eaa5105ec9f6dff15f63271315c1db1f2121add4cfc2b27a4d61d9f035b7",
+      "bytes": 135910,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/Healthscore_Card.png",
+      "status": 200,
+      "sha256": "991df038933ae9bee04542f5fa0ce0d1f52482db8547a8868c75390107604328",
+      "bytes": 48332,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-2.webp",
+      "status": 200,
+      "sha256": "c122fd8d8abfd68f6c5e5fa68429382df4ea5157b37984c1f07f548c4fdeddf9",
+      "bytes": 32502,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/HCM-Data-Extract-Report-Taleo-Migration.png",
+      "status": 200,
+      "sha256": "db84ffc448ea42e54d878ec8e78aeb1e52abec015ef1c46a722736bd981c5336",
+      "bytes": 234419,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/Taleo-New-Hire-HCM-Migration.png",
+      "status": 200,
+      "sha256": "acb25118cb39484c0da6c04a499cf0a36d9d03928a6d62d678e0daa99486fdb8",
+      "bytes": 70226,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/GT-Connect-Architecture.PNG",
+      "status": 200,
+      "sha256": "ba5d3b1b2d3419a06815b225a5222e58ea1146b7085da3d70971997653395b0d",
+      "bytes": 118218,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/mainframe-to-AWS.png",
+      "status": 200,
+      "sha256": "cda6aa2d137a6580f6730e095a0af2b8a75084df682c55d89c94a3c6c8c871b6",
+      "bytes": 167618,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-AI-Lakehouse-Coversational-Analytics.png",
+      "status": 200,
+      "sha256": "59059162af1f59ec05c745782ad80f760527993022271bf5dc47f6b7592e778c",
+      "bytes": 221234,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-3.webp",
+      "status": 200,
+      "sha256": "03386df9224378ca277e5c5310f7a22b9d6c8541d32b59b9c8a85083dbf496b9",
+      "bytes": 57238,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/IMG_1959-Photoroom.png",
+      "status": 200,
+      "sha256": "92994822fa0adb6183e1fbcb00d6efb1fa9330953942458d13fb647aed2ef75a",
+      "bytes": 400528,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/cloud-archive.gif 2.webp",
+      "status": 200,
+      "sha256": "05cbe46c2d9c974a80047078256fa571b7f3fab3ae5aa3ec3a51f36cd2348a17",
+      "bytes": 33684,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/mainframe-to-AWS-architecture.png",
+      "status": 200,
+      "sha256": "dc87c471dd9d2956a62929a780687cc5aee4b15e57c0aa93549060d216c6e382",
+      "bytes": 625934,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/Healthscore-Card-Architecture.png",
+      "status": 200,
+      "sha256": "6e19c79e0f0cc220c3eb2a31f33179595a790a8e898de89680f748bee1825da9",
+      "bytes": 228690,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-4.webp",
+      "status": 200,
+      "sha256": "8cc26e2fbbb74f0c02d2bccb4759fe7a17bc43e9aa4b9e326a3b2dce98212051",
+      "bytes": 33004,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-Flat-Files-Archival-Lakehouse-architecture.png",
+      "status": 200,
+      "sha256": "0a4d87650c78fce8ca346a9fe8c877c992a23a352e775ccf8ed3fb729acc3c36",
+      "bytes": 79322,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-8.webp",
+      "status": 200,
+      "sha256": "fbad2dcf2f4029fc13cb92ba2f09ac16267b30f5b60435b1d253d44cc0ce34f7",
+      "bytes": 91720,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/AWS-AI-Engineering-Knowledge-Chatbot.png",
+      "status": 200,
+      "sha256": "f4aeec4809e0611d3a62fcf20f3b8f89a9eee62e8ed3f6e4fad044bbdcccfa72",
+      "bytes": 131201,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/lake-house-architecture.png",
+      "status": 200,
+      "sha256": "cb953c56ad4b5f72852a9710e11b7d39821a899638b9275af40ae9c72c8b9249",
+      "bytes": 491751,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-9.webp",
+      "status": 200,
+      "sha256": "2917c37632259e402e2627b05c68063902eefee6767739fc5db79b114a671987",
+      "bytes": 33266,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/Adobe Express - file.png",
+      "status": 200,
+      "sha256": "562cb3165598965ccf7618c518dfa984f82ea212a2154b5acc88afd920e45c84",
+      "bytes": 3772553,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/LRL-Data-Ingestion.jpeg",
+      "status": 200,
+      "sha256": "02b880e0787411cee05af45fb2ca7d7ce4f76d4be0f49b29391343fe30a21a03",
+      "bytes": 38754,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/Elightfold-HCM-and-Taleo-System-Integration.png",
+      "status": 200,
+      "sha256": "1a48b72e0d818a0dd6fcee44ae6096a70f13c52bbef101e1cb770adb1e1d0407",
+      "bytes": 22659,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/portfolio/portfolio-5.webp",
+      "status": 200,
+      "sha256": "784b83e9a8799bd55727151127f4dedaee5bb16bfb7eb59cf919cba6828595a1",
+      "bytes": 9354,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/services-4.webp",
+      "status": 200,
+      "sha256": "d08824f4c606f07d7a2a380775cf48aeeb4d394eb4f18b17c7027c109a44d491",
+      "bytes": 48232,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/service-details-cloud-architecture-design.png",
+      "status": 200,
+      "sha256": "b93b7bd809a92b96ba6a6a6345cee81db9b8e78ad9b619020f7a2219be0ffbe5",
+      "bytes": 21188,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/service-details-aws-cloud-infrastructure-automation.png",
+      "status": 200,
+      "sha256": "d7f4e1f315d950e138e7e45001adae20033d461d30874a5881e0f32e1d0459f1",
+      "bytes": 672695,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/services-details-aws-cloud-data-engineering-warehousing.png",
+      "status": 200,
+      "sha256": "db1273595d355b61a7557139f82aa6776b47cc1801c823a7e3364c8b6a7aee86",
+      "bytes": 2113090,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/service-details-aws-cloud-cost-optimization.jpg",
+      "status": 200,
+      "sha256": "5ac3fa0b7ca6cb6807d8a7efb11b1d12dbee282c5492dabe7f054c33a454e4d7",
+      "bytes": 64497,
+      "contentType": "image/jpeg",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/servive-details-cloud-data-security-and-governance.png",
+      "status": 200,
+      "sha256": "16e40508a33d2a0811e19cf4b6d6eddd4862703541d0f43c18641a302b34b8de",
+      "bytes": 145183,
+      "contentType": "image/png",
+      "mac_source_match": true
+    },
+    {
+      "path": "assets/img/services/service-details-real-time-data-processing.webp",
+      "status": 200,
+      "sha256": "5aad9edf532225c6af13dd036d0330f8748863dd6528bc411e383f88ff3e9337",
+      "bytes": 37086,
+      "contentType": "image/webp",
+      "mac_source_match": true
+    }
+  ],
+  "unavailableSourcePaths": [],
+  "referencedPathsChecked": {
+    "assets/img/person/person-f-1.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-f-2.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-f-3.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-f-4.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-m-1.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-m-2.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-m-3.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-m-4.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-m-5.webp": {
+      "status": 404
+    },
+    "assets/img/person/person-m-6.webp": {
+      "status": 404
+    },
+    "assets/img/portfolio/CIAM.pngCIAM.png": {
+      "status": 404
+    },
+    "assets/img/portfolio/LRL-Data-Ingestion.jpegp": {
+      "status": 404
+    }
+  }
+}

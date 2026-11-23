@@ -1,0 +1,16 @@
+{
+  "name": "gokul-legacy-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-public.mjs",
+    "verify:live": "node scripts/verify-live.mjs"
+  },
+  "devDependencies": {
+    "firebase-tools": "15.37.0"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

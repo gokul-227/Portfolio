@@ -1,0 +1,8 @@
+node_modules/
+.firebase/
+.firebase-credentials*.json
+gha-creds-*.json
+firebase-debug.log
+.DS_Store
+.env
+.env.*
